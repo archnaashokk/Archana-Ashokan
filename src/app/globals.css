@@ -207,6 +207,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .media-card { display: block; width: 100%; grid-column: span 6; padding: 0; border: 0; background: transparent; color: inherit; text-align: left; }
 .pdf-cover { position: relative; display: block; width: 100%; height: clamp(260px,38vw,480px); overflow: hidden; border: 1px solid var(--line); background: #25251f; cursor: pointer; }
 .pdf-cover iframe { width: 100%; height: 100%; border: 0; background: #f1eee7; pointer-events: none; }
+.pdf-cover-link { position: absolute; z-index: 1; inset: 0; display: block; }
+.pdf-cover-link:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
 .pdf-cover-open { position: absolute; inset: auto 12px 12px auto; display: flex; align-items: center; gap: 7px; padding: 10px 13px; border-radius: 999px; background: var(--accent); color: var(--bg); font-size: 10px; opacity: .94; }
 .media-card .project-meta { padding: 12px 1px 0; }
 .video-card { position: relative; aspect-ratio: 1.38; overflow: hidden; background: radial-gradient(ellipse at 50% 40%,#38382e,#171715 68%); cursor: pointer; }
@@ -245,10 +247,9 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .design-card { width: 100%; }
 .pdf-cover { height: auto; aspect-ratio: .68; border-color: rgba(240,239,233,.15); background: #20201d; }
 .pdf-cover iframe { display: block; width: 100%; height: 100%; background: #20201d; }
-.pdf-cover.pdf-cover-portrait iframe { position: absolute; top: 50%; left: 0; height: 276px; transform: translateY(-50%); }
-.pdf-cover.pdf-cover-landscape iframe { position: absolute; top: 50%; left: 0; height: 112px; transform: translateY(-50%); }
-.pdf-cover.pdf-cover-portrait:hover iframe { transform: translateY(-50%) scale(1.035); }
-.pdf-cover.pdf-cover-landscape:hover iframe { transform: translateY(-50%) scale(1.035); }
+.pdf-cover.pdf-cover-portrait iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; background: #20201d; transform: none; }
+.pdf-cover.pdf-cover-landscape iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; background: #20201d; transform: none; }
+.pdf-cover.pdf-cover-portrait:hover iframe,.pdf-cover.pdf-cover-landscape:hover iframe { transform: none; }
 .design-image { position: relative; width: 100%; aspect-ratio: .68; overflow: hidden; background: #20201d; }
 .design-image img { object-fit: contain; transition: transform .7s cubic-bezier(.2,.65,.2,1); }
 .design-card:hover .design-image img { transform: scale(1.035); }

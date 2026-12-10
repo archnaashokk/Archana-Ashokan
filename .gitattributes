@@ -1,0 +1,2 @@
+public/my-works/brand-book/brand-book.pdf filter=lfs diff=lfs merge=lfs -text
+public/my-works/menu-book/Goodies[[:space:]]Cafe[[:space:]]Menu[[:space:]]finalll.pdf filter=lfs diff=lfs merge=lfs -text
