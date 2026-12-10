@@ -10,7 +10,7 @@ const NAV = ["About", "Services", "Work", "Skills", "Experience"];
 const CATEGORIES = ["All work", "Graphic Design", "Video Editing", "Videography"];
 type DesignWork = { type: "pdf"; title: string; src: string; pages: number; detail?: string; openInNewTab?: boolean } | { type: "image"; title: string; src: string; alt: string };
 const designWorks: DesignWork[] = [
-  { type: "pdf", title: "Brand Book", src: "/my-works/brand-book/brand-book.pdf", pages: 39 },
+  { type: "pdf", title: "Brand Book", src: "/my-works/brand-book/Brand_Book.pdf", pages: 39 },
   { type: "pdf", title: "Menu Book Design", src: "/my-works/menu-book/Menu Book.pdf", pages: 0, detail: "Graphic Design / Print Design", openInNewTab: true },
 ];
 const editingWorks = [{ src: "/videos/video-editing/edit1.mp4" }];

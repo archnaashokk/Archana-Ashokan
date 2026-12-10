@@ -250,6 +250,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .pdf-cover.pdf-cover-portrait iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; background: #20201d; transform: none; }
 .pdf-cover.pdf-cover-landscape iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; background: #20201d; transform: none; }
 .pdf-cover.pdf-cover-portrait:hover iframe,.pdf-cover.pdf-cover-landscape:hover iframe { transform: none; }
+.pdf-cover-thumbnail { object-fit: contain; object-position: center; padding: 8px; background: #20201d; }
 .design-image { position: relative; width: 100%; aspect-ratio: .68; overflow: hidden; background: #20201d; }
 .design-image img { object-fit: contain; transition: transform .7s cubic-bezier(.2,.65,.2,1); }
 .design-card:hover .design-image img { transform: scale(1.035); }
